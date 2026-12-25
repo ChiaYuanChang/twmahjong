@@ -1,0 +1,26 @@
+.claude/
+.codex/
+# Python-generated files
+__pycache__/
+*.py[oc]
+.pytest_cache/
+.ruff_cache/
+.uv-cache/
+build/
+dist/
+wheels/
+*.egg-info
+# Virtual environments
+.venv
+.idea/
+.worktrees/
+logs/
+
+# Web application build and test outputs
+node_modules/
+frontend/test-results/
+frontend/playwright-report/
+*.tsbuildinfo
+
+# Local storage credentials
+.env.storage*

@@ -1,0 +1,47 @@
+[project]
+name = "twmahjong"
+version = "0.1.0"
+description = "Deterministic Taiwanese 16-tile Mahjong engine and protocol"
+readme = "README.md"
+authors = [
+    { name = "Albert Chang", email = "albert.chang@aiplux.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic>=2.11.0,<3.0.0",
+]
+
+[project.optional-dependencies]
+pettingzoo = [
+    "pettingzoo>=1.28.0,<2.0.0",
+    "numpy>=2.0.0,<3.0.0",
+]
+gymnasium = [
+    "gymnasium>=1.4.0,<2.0.0",
+    "numpy>=2.0.0,<3.0.0",
+]
+openspiel = [
+    "open-spiel>=2.0.2,<3.0.0",
+    "numpy>=2.0.0,<3.0.0",
+]
+adapters = [
+    "pettingzoo>=1.28.0,<2.0.0",
+    "gymnasium>=1.4.0,<2.0.0",
+    "open-spiel>=2.0.2,<3.0.0",
+    "numpy>=2.0.0,<3.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.0",
+    "ruff>=0.12.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+addopts = ["-q"]
+pythonpath = ["src"]
+testpaths = ["tests"]
